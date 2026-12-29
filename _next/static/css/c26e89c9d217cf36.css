@@ -1,0 +1,1 @@
+:has(nav[data-testid=navbar]){box-shadow:none}nav[data-testid=navbar]{box-shadow:none;border-top:1px solid #cfcfcf;padding-top:0}.persona-menu button[aria-expanded=false]+#persona-menu li[aria-label="Sign Out Menu Item"]{display:none}
